@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="532" viewBox="0 0 920 532">
+<rect width="920" height="532" rx="24" fill="#0b0b18"/>
+<text x="36" y="44" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f5f3ff">ARA 1250 · Price Manager</text>
+<text x="36" y="70" font-family="sans-serif" font-size="14" fill="#a5b4fc">Current price (bright) vs suggested price for the target margin (outline) · 2026-12-17</text>
+<text x="36" y="114" font-family="sans-serif" font-size="15" fill="#e9e7ff">Aurora Lamp</text>
+<rect x="240" y="92" width="156.4" height="26" rx="13" fill="none" stroke="#ff3b6b" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="240" y="97" width="184.1" height="16" rx="8" fill="#ff3b6b"/>
+<text x="432.1" y="114" font-family="sans-serif" font-size="14" fill="#e9e7ff">89.90 → 76.36 · 38.3%</text>
+<text x="36" y="178" font-family="sans-serif" font-size="15" fill="#e9e7ff">Breeze Fan</text>
+<rect x="240" y="156" width="253.2" height="26" rx="13" fill="none" stroke="#ff8a3d" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="240" y="161" width="243.7" height="16" rx="8" fill="#ff8a3d"/>
+<text x="501.2" y="178" font-family="sans-serif" font-size="14" fill="#e9e7ff">119.00 → 123.64 · 27.9%</text>
+<text x="36" y="242" font-family="sans-serif" font-size="15" fill="#e9e7ff">Cedar Shelf</text>
+<rect x="240" y="220" width="353.7" height="26" rx="13" fill="none" stroke="#ffd23d" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="240" y="225" width="430.0" height="16" rx="8" fill="#ffd23d"/>
+<text x="678.0" y="242" font-family="sans-serif" font-size="14" fill="#e9e7ff">210.00 → 172.73 · 39.8%</text>
+<text x="36" y="306" font-family="sans-serif" font-size="15" fill="#e9e7ff">Delta Mug</text>
+<rect x="240" y="284" width="29.8" height="26" rx="13" fill="none" stroke="#3dff8a" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="240" y="289" width="51.0" height="16" rx="8" fill="#3dff8a"/>
+<text x="299.0" y="306" font-family="sans-serif" font-size="14" fill="#e9e7ff">24.90 → 14.55 · 52.9%</text>
+<text x="36" y="370" font-family="sans-serif" font-size="15" fill="#e9e7ff">Echo Speaker</text>
+<rect x="240" y="348" width="204.8" height="26" rx="13" fill="none" stroke="#3dc8ff" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="240" y="353" width="204.6" height="16" rx="8" fill="#3dc8ff"/>
+<text x="452.8" y="370" font-family="sans-serif" font-size="14" fill="#e9e7ff">99.90 → 100.00 · 29.9%</text>
+<text x="36" y="434" font-family="sans-serif" font-size="15" fill="#e9e7ff">Fable Notebook</text>
+<rect x="240" y="412" width="24.2" height="26" rx="13" fill="none" stroke="#b03dff" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="240" y="417" width="30.5" height="16" rx="8" fill="#b03dff"/>
+<text x="278.5" y="434" font-family="sans-serif" font-size="14" fill="#e9e7ff">14.90 → 11.82 · 41.4%</text>
+<text x="36" y="512" font-family="sans-serif" font-size="12" fill="#8b8bb8">Fictional demo data · organizes user-supplied numbers only · not pricing advice</text></svg>
